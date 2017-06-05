@@ -3,6 +3,7 @@
     * Start
     * Pause
 * Character movement
+    * Collision
 * Enemy movement
 * Item behavior (good, bad)
 * Random room generation
