@@ -24,3 +24,4 @@
 * Rooms
     * floors/themes
 * Bosses
+* Objectives
