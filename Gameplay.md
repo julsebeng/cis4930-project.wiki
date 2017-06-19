@@ -13,6 +13,6 @@
 ### Hero
 * Melee based combat - press a button to swing sword at enemies (start game with bear hands/throwing punches? _beowulf_ bonus legacy for beating enemies with certain weapons i.e. Grendel with bear hands).
 * May acquire a shield which will block damage on the side character is facing
-* Item slots for upgrades include armor (head/chest/legs/feet?), right hand (weapon), left hand (shield/second weapon?), and pendants/other charms
+* Item slots for upgrades include armor (head/chest/legs/feet?), right hand (weapon), left hand (shield/second weapon?), and pendants/other charms, mounts?
 * May have some limited use ability? Either cooldown timer (rage) or interchangeable spells with an upgradeable mana pool
 * This ability would provide an easy way to branch character out into various classes for more rogue-like play
