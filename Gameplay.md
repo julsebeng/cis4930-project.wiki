@@ -1,5 +1,6 @@
 ### Story
 * In the start room of every floor the player is given a choice (right or left). Each path ends with a different boss after a series of rooms. The boss at the end is indicated in the start room. Every boss gives a boost to the player's **legacy** (dependent on the boss). <_task_>
+* Sometimes the decision will be made for you, as one option will be inaccessible without a certain item - thick forest, ocean (an axe as a weapon, a ship available respectively)
 * After choosing left or right from the start you cannot go back to the start room. Sometimes when entering the first room after choosing, the player is given an extra, optional, objective (kill all the goblins in the forest). <_task_>
 * Otherwise killing enemies in rooms isn't required? (_zelda_) but will give pickups
 * At the end of the floor the player is rewarded an item for every task completed. Items increase the player's **pride**. Generally items make game the easier for the player.
