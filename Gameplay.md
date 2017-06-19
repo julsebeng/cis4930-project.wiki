@@ -9,3 +9,4 @@
 * After defeating Grendel's mother if legacy after beating her isn't high enough the game ends (beta victory).
 * If legacy _is_ high enough then there is one more floor with **The Dragon** as the final boss. With the dragon's thick hide most damage is negated except for weak spots to target between attacks. All or some of the dragon's attacks (fire) do more damage the higher the player's pride.
 * Killing the dragon is the true, final victory.
+# Hero
