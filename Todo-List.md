@@ -14,3 +14,13 @@
 * Main character
 * Enemy sprites
 * Item drop sprites
+
+## Design Elements
+* Items
+    * Weapons/shields
+    * Armor
+    * Charms
+* Enemies
+* Rooms
+    * floors/themes
+* Bosses
