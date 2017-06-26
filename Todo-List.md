@@ -1,8 +1,10 @@
 ## Mechanics
 * Menus
-    * Start
+    * ~~Start~~
     * Pause
 * Character movement
+    * ~~Basic movement~~
+    * More nuanced movement (momentum, resolving multiple buttons pressed at once, etc)
     * Collision
 * Enemy movement
 * Item behavior (good, bad)
