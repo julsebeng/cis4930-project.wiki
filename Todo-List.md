@@ -6,6 +6,7 @@
     * ~~Basic movement~~
     * More nuanced movement (momentum, resolving multiple buttons pressed at once, etc)
     * Collision
+* Room transitions
 * Enemy movement
 * Item behavior (good, bad)
 * Random room generation
