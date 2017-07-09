@@ -4,7 +4,7 @@
     * ~~Pause~~
 * Character movement
     * ~~Basic movement~~
-    * More nuanced movement (momentum, resolving multiple buttons pressed at once, etc)
+    * ~~More nuanced movement (momentum, resolving multiple buttons pressed at once, etc)~~
     * Collision
 * Room transitions
     * Collision detection with edge of screen/"doorway"
