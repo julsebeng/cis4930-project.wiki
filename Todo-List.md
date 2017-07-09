@@ -15,7 +15,8 @@
     * every room defaults to being fully closed in
     * A floor has some equation to determine its size (FM = floor multiplier)
         * size/room count = 5*FM +\- rand(0,FM) -- as an arbitrary example
-    * when generating a room create a probability it will lead to another room at one of the three exit possibilities (top/right/bottom/left; one will have been the entrance) and if it is decided that location is an exit then remove the wall at that location
+    * when generating a room create a probability that that room will lead to another room at one of the three exit possibilities (top/right/bottom/left; one will have been the entrance) and if it is decided that location is an exit then remove the wall at that location
+        * the probability is based on how many rooms have been generated so far versus how many rooms the floor was calculated to have
 * Random item generation
     * At points in the game when the player is given an item (after beating boss) generate a random index to draw from a list of items. Remove the item from the list after
 * Random enemy generation
