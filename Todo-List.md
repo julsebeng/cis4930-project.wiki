@@ -1,3 +1,9 @@
+# Todo 7/10/17
+    * Life bar
+    * Living entity superclass
+    * Player attacks
+    * Items
+
 ## Mechanics
 * Menus
     * ~~Start~~
