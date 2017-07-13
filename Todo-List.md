@@ -1,6 +1,6 @@
-# Todo 7/10/17
+* Todo 7/10/17
     * Life bar
-    * Living entity superclass
+    * ~~Living entity superclass~~
     * Player attacks
     * Items
 
